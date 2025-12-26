@@ -1,0 +1,1907 @@
+
+> ai-cv-maker@0.0.0 lint
+> eslint .
+
+
+E:\ai cv maker\.venv\Lib\site-packages\allauth\socialaccount\providers\facebook\static\facebook\js\fbconnect.js
+  1:11  error  'document' is already defined as a built-in global variable  no-redeclare
+  1:21  error  'window' is already defined as a built-in global variable    no-redeclare
+
+E:\ai cv maker\.venv\Lib\site-packages\allauth\socialaccount\providers\telegram\static\telegram\js\telegram.js
+  1:11  error  'document' is already defined as a built-in global variable  no-redeclare
+  1:21  error  'window' is already defined as a built-in global variable    no-redeclare
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\SelectFilter2.js
+  176:63  error  'e' is defined but never used  no-unused-vars
+  305:46  error  'e' is defined but never used  no-unused-vars
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\actions.js
+  105:89  error  'event' is defined but never used  no-unused-vars
+  184:46  error  'event' is defined but never used  no-unused-vars
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\admin\RelatedObjectLookups.js
+    6:15  error  'django' is not defined          no-undef
+  215:48  error  'evt' is defined but never used  no-unused-vars
+  235:75  error  'e' is defined but never used    no-unused-vars
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\autocomplete.js
+  3:15  error  'django' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\core.js
+   5:10  error  'quickElement' is defined but never used. Allowed unused vars must match /^[A-Z_]/u    no-unused-vars
+  20:10  error  'removeChildren' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  30:10  error  'findPosX' is defined but never used. Allowed unused vars must match /^[A-Z_]/u        no-unused-vars
+  43:10  error  'findPosY' is defined but never used. Allowed unused vars must match /^[A-Z_]/u        no-unused-vars
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\inlines.js
+   20:15  error  'django' is not defined          no-undef
+  172:29  error  'i' is defined but never used    no-unused-vars
+  274:44  error  'row' is defined but never used  no-unused-vars
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\prepopulate.js
+  4:15  error  'django' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\prepopulate_init.js
+  3:15  error  'django' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\theme.js
+  43:46  error  '_' is defined but never used  no-unused-vars
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\jquery\jquery.js
+     15:44  error    'module' is not defined                                                                                                                   no-undef
+     24:3   error    'module' is not defined                                                                                                                   no-undef
+    144:11  error    'Symbol' is already defined as a built-in global variable                                                                                 no-redeclare
+    608:18  error    Unexpected control character(s) in regular expression: \x1f                                                                               no-control-regex
+    780:12  error    'err' is defined but never used                                                                                                           no-unused-vars
+    780:18  error    Empty block statement                                                                                                                     no-empty
+    792:2   warning  Unused eslint-disable directive (no problems were reported from 'no-unused-expressions')
+    794:11  error    'e' is defined but never used                                                                                                             no-unused-vars
+    901:6   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+    927:15  error    'qsaError' is defined but never used                                                                                                      no-unused-vars
+    983:12  error    'e' is defined but never used                                                                                                             no-unused-vars
+   1117:2   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   1143:3   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   1187:13  error    'e' is defined but never used                                                                                                             no-unused-vars
+   1375:3   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   1390:4   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   1399:4   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   1439:13  error    'e' is defined but never used                                                                                                             no-unused-vars
+   1453:2   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   1467:2   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   1651:7   error    Unexpected constant truthiness on the left-hand side of a `&&` expression                                                                 no-constant-binary-expression
+   1833:28  error    Do not access Object.prototype method 'hasOwnProperty' from target object                                                                 no-prototype-builtins
+   1965:5   warning  Unused eslint-disable directive (no problems were reported from 'no-unused-expressions')
+   2393:4   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   2465:5   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   2480:6   warning  Unused eslint-disable directive (no problems were reported from 'eqeqeq')
+   2721:2   warning  Unused eslint-enable directive (no matching eslint-disable directives were found)
+   2757:31  error    Unnecessary escape character: \/                                                                                                          no-useless-escape
+   3058:55  error    Empty block statement                                                                                                                     no-empty
+   4176:14  error    'e' is defined but never used                                                                                                             no-unused-vars
+   4176:18  error    Empty block statement                                                                                                                     no-empty
+   4638:28  error    Unnecessary escape character: \/                                                                                                          no-useless-escape
+   6178:15  error    'e' is defined but never used                                                                                                             no-unused-vars
+   6178:19  error    Empty block statement                                                                                                                     no-empty
+   7356:4   warning  Unused eslint-disable directive (no problems were reported from 'no-loop-func')
+   8102:4   error    Rule "no-unused-expressions" is already configured by another configuration comment in the preceding code. This configuration is ignored
+   8518:12  error    'e' is defined but never used                                                                                                             no-unused-vars
+   8518:16  error    Empty block statement                                                                                                                     no-empty
+   9374:22  error    'urlAnchor.href' is assigned to itself                                                                                                    no-self-assign
+   9377:14  error    'e' is defined but never used                                                                                                             no-unused-vars
+   9801:12  error    'e' is defined but never used                                                                                                             no-unused-vars
+   9801:16  error    Empty block statement                                                                                                                     no-empty
+  10676:38  error    'define' is not defined                                                                                                                   no-undef
+  10677:2   error    'define' is not defined                                                                                                                   no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\jquery\jquery.min.js
+  2:71     error  'module' is not defined                                                    no-undef
+  2:86     error  'module' is not defined                                                    no-undef
+  2:3270   error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:4597   error  Unexpected control character(s) in regular expression: \x1f                no-control-regex
+  2:6525   error  'e' is defined but never used                                              no-unused-vars
+  2:6820   error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:7258   error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:7461   error  'e' is defined but never used                                              no-unused-vars
+  2:7764   error  'e' is defined but never used                                              no-unused-vars
+  2:9052   error  'e' is defined but never used                                              no-unused-vars
+  2:9646   error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:11434  error  'e' is defined but never used                                              no-unused-vars
+  2:11943  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:13049  error  Unexpected constant truthiness on the left-hand side of a `&&` expression  no-constant-binary-expression
+  2:13856  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:14066  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:14224  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:14540  error  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+  2:15232  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:15586  error  'e' is defined but never used                                              no-unused-vars
+  2:15588  error  Empty block statement                                                      no-empty
+  2:17443  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:17541  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:17601  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:17728  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:18898  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:19630  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:19743  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:21298  error  Unnecessary escape character: \/                                           no-useless-escape
+  2:31053  error  'e' is defined but never used                                              no-unused-vars
+  2:31055  error  Empty block statement                                                      no-empty
+  2:34816  error  Unnecessary escape character: \/                                           no-useless-escape
+  2:36474  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:36590  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:43519  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:47142  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:48708  error  'e' is defined but never used                                              no-unused-vars
+  2:48710  error  Empty block statement                                                      no-empty
+  2:57439  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:58614  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:64312  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:67209  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:68901  error  'e' is defined but never used                                              no-unused-vars
+  2:68903  error  Empty block statement                                                      no-empty
+  2:72295  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:73901  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:74681  error  'r.href' is assigned to itself                                             no-self-assign
+  2:74757  error  'e' is defined but never used                                              no-unused-vars
+  2:79555  error  'e' is defined but never used                                              no-unused-vars
+  2:79557  error  Empty block statement                                                      no-empty
+  2:82697  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:87218  error  'define' is not defined                                                    no-undef
+  2:87230  error  'define' is not defined                                                    no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\af.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ar.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\az.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\bg.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\bn.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\bs.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ca.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\cs.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\da.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\de.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\dsb.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\el.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\en.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\es.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\et.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\eu.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\fa.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\fi.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\fr.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\gl.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\he.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\hi.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\hr.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\hsb.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\hu.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\hy.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\id.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\is.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\it.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ja.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ka.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\km.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ko.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\lt.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\lv.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\mk.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ms.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\nb.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ne.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\nl.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\pl.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ps.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\pt-BR.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\pt.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ro.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\ru.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\sk.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\sl.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\sq.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\sr-Cyrl.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\sr.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\sv.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\th.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\tk.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\tr.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\uk.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\vi.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\zh-CN.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\i18n\zh-TW.js
+  3:16  error  'jQuery' is not defined  no-undef
+  3:24  error  'jQuery' is not defined  no-undef
+  3:35  error  'jQuery' is not defined  no-undef
+  3:54  error  'jQuery' is not defined  no-undef
+  3:82  error  'jQuery' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\select2.full.js
+     9:39  error  'define' is not defined                                                                   no-undef
+    11:5   error  'define' is not defined                                                                   no-undef
+    12:44  error  'module' is not defined                                                                   no-undef
+    14:5   error  'module' is not defined                                                                   no-undef
+    21:20  error  'require' is not defined                                                                  no-undef
+    24:20  error  'require' is not defined                                                                  no-undef
+    44:5   error  'S2' is already defined                                                                   no-redeclare
+    52:10  error  'setTimeout' is already defined as a built-in global variable                             no-redeclare
+   753:42  error  Unnecessary escape character: \/                                                          no-useless-escape
+  1059:11  error  '$label' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u    no-unused-vars
+  1089:49  error  '$container' is defined but never used                                                    no-unused-vars
+  1311:17  error  'evt' is defined but never used                                                           no-unused-vars
+  1442:55  error  '$container' is defined but never used                                                    no-unused-vars
+  1555:46  error  'data' is defined but never used                                                          no-unused-vars
+  1588:39  error  'KEYS' is defined but never used                                                          no-unused-vars
+  1610:57  error  '$container' is defined but never used                                                    no-unused-vars
+  1634:43  error  'evt' is defined but never used                                                           no-unused-vars
+  1638:42  error  'evt' is defined but never used                                                           no-unused-vars
+  1642:37  error  'evt' is defined but never used                                                           no-unused-vars
+  1696:31  error  '$element' is defined but never used                                                      no-unused-vars
+  1696:41  error  'options' is defined but never used                                                       no-unused-vars
+  1714:48  error  'container' is defined but never used                                                     no-unused-vars
+  1714:59  error  '$container' is defined but never used                                                    no-unused-vars
+  1810:14  error  'Utils' is defined but never used                                                         no-unused-vars
+  2029:37  error  'evt' is defined but never used                                                           no-unused-vars
+  2092:17  error  'evt' is defined but never used                                                           no-unused-vars
+  2142:50  error  'decorated' is defined but never used                                                     no-unused-vars
+  3149:25  error  '$element' is defined but never used                                                      no-unused-vars
+  3149:35  error  'options' is defined but never used                                                       no-unused-vars
+  3155:45  error  'callback' is defined but never used                                                      no-unused-vars
+  3159:43  error  'params' is defined but never used                                                        no-unused-vars
+  3159:51  error  'callback' is defined but never used                                                      no-unused-vars
+  3163:42  error  'container' is defined but never used                                                     no-unused-vars
+  3163:53  error  '$container' is defined but never used                                                    no-unused-vars
+  3290:55  error  '$container' is defined but never used                                                    no-unused-vars
+  3599:9   error  'matches' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u   no-unused-vars
+  3780:45  error  '_' is defined but never used                                                             no-unused-vars
+  4061:43  error  '$dropdown' is defined but never used                                                     no-unused-vars
+  4061:54  error  '$container' is defined but never used                                                    no-unused-vars
+  4076:17  error  'Utils' is defined but never used                                                         no-unused-vars
+  4114:40  error  'evt' is defined but never used                                                           no-unused-vars
+  4170:45  error  'evt' is defined but never used                                                           no-unused-vars
+  4182:43  error  '_' is defined but never used                                                             no-unused-vars
+  4182:46  error  'params' is defined but never used                                                        no-unused-vars
+  4390:50  error  'decorated' is defined but never used                                                     no-unused-vars
+  4448:41  error  'ev' is defined but never used                                                            no-unused-vars
+  4454:17  error  'e' is defined but never used                                                             no-unused-vars
+  4573:50  error  'decorated' is defined but never used                                                     no-unused-vars
+  4809:14  error  'EnglishTranslation' is defined but never used                                            no-unused-vars
+  5026:27  error  Unexpected control character(s) in regular expression: \x00                               no-control-regex
+  5171:18  error  'e' is defined but never used                                                             no-unused-vars
+  5176:20  error  'ex' is defined but never used                                                            no-unused-vars
+  5891:39  error  'data' is defined but never used                                                          no-unused-vars
+  6073:31  error  'clazz' is defined but never used                                                         no-unused-vars
+  6130:30  error  'clazz' is defined but never used                                                         no-unused-vars
+  6535:9   error  'module' is not defined                                                                   no-undef
+  6762:15  error  'instance' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\select2\select2.full.min.js
+  2:41     error  'define' is not defined                                          no-undef
+  2:52     error  'define' is not defined                                          no-undef
+  2:98     error  'module' is not defined                                          no-undef
+  2:113    error  'module' is not defined                                          no-undef
+  2:191    error  'require' is not defined                                         no-undef
+  2:209    error  'require' is not defined                                         no-undef
+  2:241    error  'jQuery' is not defined                                          no-undef
+  2:935    error  Expected a conditional expression and instead saw an assignment  no-cond-assign
+  2:3306   error  '$' is not defined                                               no-undef
+  2:5897   error  Unnecessary escape character: \/                                 no-useless-escape
+  2:10015  error  'e' is defined but never used                                    no-unused-vars
+  2:12760  error  'e' is defined but never used                                    no-unused-vars
+  2:14565  error  't' is defined but never used                                    no-unused-vars
+  2:16250  error  'e' is defined but never used                                    no-unused-vars
+  2:16553  error  'i' is defined but never used                                    no-unused-vars
+  2:16933  error  'e' is defined but never used                                    no-unused-vars
+  2:17302  error  'e' is defined but never used                                    no-unused-vars
+  2:17343  error  'e' is defined but never used                                    no-unused-vars
+  2:17371  error  'e' is defined but never used                                    no-unused-vars
+  2:18073  error  'e' is defined but never used                                    no-unused-vars
+  2:18075  error  't' is defined but never used                                    no-unused-vars
+  2:18345  error  'e' is defined but never used                                    no-unused-vars
+  2:18347  error  't' is defined but never used                                    no-unused-vars
+  2:19494  error  'e' is defined but never used                                    no-unused-vars
+  2:22666  error  'e' is defined but never used                                    no-unused-vars
+  2:23598  error  'e' is defined but never used                                    no-unused-vars
+  2:23971  error  'e' is defined but never used                                    no-unused-vars
+  2:32741  error  'e' is defined but never used                                    no-unused-vars
+  2:32743  error  't' is defined but never used                                    no-unused-vars
+  2:32842  error  'e' is defined but never used                                    no-unused-vars
+  2:32947  error  'e' is defined but never used                                    no-unused-vars
+  2:32949  error  't' is defined but never used                                    no-unused-vars
+  2:33051  error  'e' is defined but never used                                    no-unused-vars
+  2:33053  error  't' is defined but never used                                    no-unused-vars
+  2:34474  error  't' is defined but never used                                    no-unused-vars
+  2:39709  error  'e' is defined but never used                                    no-unused-vars
+  2:42781  error  'e' is defined but never used                                    no-unused-vars
+  2:42783  error  't' is defined but never used                                    no-unused-vars
+  2:42916  error  'e' is defined but never used                                    no-unused-vars
+  2:43539  error  'e' is defined but never used                                    no-unused-vars
+  2:44438  error  'e' is defined but never used                                    no-unused-vars
+  2:44580  error  'e' is defined but never used                                    no-unused-vars
+  2:44582  error  't' is defined but never used                                    no-unused-vars
+  2:47395  error  'e' is defined but never used                                    no-unused-vars
+  2:48273  error  'e' is defined but never used                                    no-unused-vars
+  2:48385  error  'e' is defined but never used                                    no-unused-vars
+  2:49935  error  'e' is defined but never used                                    no-unused-vars
+  2:52774  error  'e' is defined but never used                                    no-unused-vars
+  2:55076  error  Unexpected control character(s) in regular expression: \x00      no-control-regex
+  2:56593  error  'e' is defined but never used                                    no-unused-vars
+  2:56656  error  'e' is defined but never used                                    no-unused-vars
+  2:66107  error  'e' is defined but never used                                    no-unused-vars
+  2:69045  error  'e' is defined but never used                                    no-unused-vars
+  2:69618  error  'e' is defined but never used                                    no-unused-vars
+  2:76936  error  'module' is not defined                                          no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\xregexp\xregexp.js
+     1:73     error    'module' is not defined                                                                                   no-undef
+     1:128    error    'define' is not defined                                                                                   no-undef
+     1:140    error    'define' is not defined                                                                                   no-undef
+     1:244    error    'global' is not defined                                                                                   no-undef
+     1:339    error    'define' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                             no-unused-vars
+     1:346    error    'module' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                             no-unused-vars
+     1:353    error    'exports' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                            no-unused-vars
+     1:468    error    'require' is not defined                                                                                  no-undef
+     1:771    error    'require' is not defined                                                                                  no-undef
+    32:991    error    Unsafe usage of ThrowStatement                                                                            no-unsafe-finally
+   181:18     error    Do not access Object.prototype method 'hasOwnProperty' from target object                                 no-prototype-builtins
+   195:20     error    Do not access Object.prototype method 'hasOwnProperty' from target object                                 no-prototype-builtins
+   441:991    error    Unsafe usage of ThrowStatement                                                                            no-unsafe-finally
+   488:35     error    Unnecessary escape character: \}                                                                          no-useless-escape
+   518:12     error    'exception' is defined but never used                                                                     no-unused-vars
+   775:7      error    'inlineCommentPattern' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u      no-unused-vars
+   776:7      error    'lineCommentPattern' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u        no-unused-vars
+   777:7      error    'quantifierPattern' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u         no-unused-vars
+  1289:15     error    Unnecessary escape character: \[                                                                          no-useless-escape
+  1399:10     error    Expected a conditional expression and instead saw an assignment                                           no-cond-assign
+  1596:27     error    Do not access Object.prototype method 'hasOwnProperty' from target object                                 no-prototype-builtins
+  2401:31     error    Unnecessary escape character: \$                                                                          no-useless-escape
+  2401:7895   error    Unnecessary escape character: \$                                                                          no-useless-escape
+  2401:7984   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8086   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8144   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8219   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8348   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8419   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8541   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8579   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8629   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8735   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:8907   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9080   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9175   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9294   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9339   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9358   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9410   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9584   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9685   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9802   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9873   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:9924   error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10057  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10102  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10127  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10171  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10474  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10669  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10706  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10725  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10803  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:10965  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:11017  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:11121  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:11372  error    Unexpected joined character sequence in character class                                                   no-misleading-character-class
+  2401:11421  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:11643  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:11760  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:11838  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:12135  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:12161  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:12219  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2401:12716  error    Unexpected combined character in character class                                                          no-misleading-character-class
+  2437:884    error    'exports' is defined but never used                                                                       no-unused-vars
+  2439:70     error    'exports' is defined but never used                                                                       no-unused-vars
+  2441:74     error    'exports' is defined but never used                                                                       no-unused-vars
+  2443:75     error    'exports' is defined but never used                                                                       no-unused-vars
+  2445:74     error    'exports' is defined but never used                                                                       no-unused-vars
+  2447:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  2449:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  2451:75     error    'exports' is defined but never used                                                                       no-unused-vars
+  2453:74     error    'exports' is defined but never used                                                                       no-unused-vars
+  2455:74     error    'exports' is defined but never used                                                                       no-unused-vars
+  2457:83     error    'exports' is defined but never used                                                                       no-unused-vars
+  2459:70     error    'exports' is defined but never used                                                                       no-unused-vars
+  2461:67     error    'exports' is defined but never used                                                                       no-unused-vars
+  2463:72     error    'exports' is defined but never used                                                                       no-unused-vars
+  2465:76     error    'exports' is defined but never used                                                                       no-unused-vars
+  2467:81     error    'exports' is defined but never used                                                                       no-unused-vars
+  2469:76     error    'exports' is defined but never used                                                                       no-unused-vars
+  2471:68     error    'exports' is defined but never used                                                                       no-unused-vars
+  2483:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  2491:85     error    'exports' is defined but never used                                                                       no-unused-vars
+  2499:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  2527:15     error    Unsafe usage of ThrowStatement                                                                            no-unsafe-finally
+  2535:133    error    'exports' is defined but never used                                                                       no-unused-vars
+  2541:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  2555:153    error    'exports' is defined but never used                                                                       no-unused-vars
+  2576:159    error    'exports' is defined but never used                                                                       no-unused-vars
+  2581:64     error    'exports' is defined but never used                                                                       no-unused-vars
+  2586:68     error    'exports' is defined but never used                                                                       no-unused-vars
+  2591:70     error    'exports' is defined but never used                                                                       no-unused-vars
+  2596:68     error    'exports' is defined but never used                                                                       no-unused-vars
+  2601:60     error    'exports' is defined but never used                                                                       no-unused-vars
+  2608:134    error    'exports' is defined but never used                                                                       no-unused-vars
+  2614:99     error    'exports' is defined but never used                                                                       no-unused-vars
+  2620:111    error    'exports' is defined but never used                                                                       no-unused-vars
+  2626:113    error    'exports' is defined but never used                                                                       no-unused-vars
+  2632:113    error    'exports' is defined but never used                                                                       no-unused-vars
+  2638:110    error    'exports' is defined but never used                                                                       no-unused-vars
+  2644:109    error    'exports' is defined but never used                                                                       no-unused-vars
+  2651:144    error    'exports' is defined but never used                                                                       no-unused-vars
+  2662:108    error    'exports' is defined but never used                                                                       no-unused-vars
+  2672:100    error    'exports' is defined but never used                                                                       no-unused-vars
+  2683:110    error    'exports' is defined but never used                                                                       no-unused-vars
+  2694:107    error    'exports' is defined but never used                                                                       no-unused-vars
+  2705:106    error    'exports' is defined but never used                                                                       no-unused-vars
+  2715:98     error    'exports' is defined but never used                                                                       no-unused-vars
+  2727:107    error    'exports' is defined but never used                                                                       no-unused-vars
+  2733:88     error    'exports' is defined but never used                                                                       no-unused-vars
+  2740:148    error    'exports' is defined but never used                                                                       no-unused-vars
+  2765:870    error    'exports' is defined but never used                                                                       no-unused-vars
+  2770:63     error    'exports' is defined but never used                                                                       no-unused-vars
+  2775:67     error    'exports' is defined but never used                                                                       no-unused-vars
+  2780:69     error    'exports' is defined but never used                                                                       no-unused-vars
+  2785:67     error    'exports' is defined but never used                                                                       no-unused-vars
+  2799:373    error    'exports' is defined but never used                                                                       no-unused-vars
+  2812:124    error    'exports' is defined but never used                                                                       no-unused-vars
+  2824:91     error    'exports' is defined but never used                                                                       no-unused-vars
+  2827:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  2840:89     error    'exports' is defined but never used                                                                       no-unused-vars
+  2851:1      error    Definition for rule 'es/no-array-prototype-foreach' was not found                                         es/no-array-prototype-foreach
+  2854:109    error    'exports' is defined but never used                                                                       no-unused-vars
+  2903:435    error    'exports' is defined but never used                                                                       no-unused-vars
+  2916:5      warning  Unused eslint-disable directive (no problems were reported from 'no-self-compare')
+  2919:7      warning  Unused eslint-disable directive (no problems were reported from 'no-self-compare')
+  2937:148    error    'exports' is defined but never used                                                                       no-unused-vars
+  3012:256    error    'exports' is defined but never used                                                                       no-unused-vars
+  3033:131    error    'exports' is defined but never used                                                                       no-unused-vars
+  3040:5      warning  Unused eslint-disable directive (no problems were reported from 'no-useless-call' or 'no-throw-literal')
+  3045:58     error    'exports' is defined but never used                                                                       no-unused-vars
+  3064:171    error    'exports' is defined but never used                                                                       no-unused-vars
+  3069:74     error    'exports' is defined but never used                                                                       no-unused-vars
+  3115:71     error    'exports' is defined but never used                                                                       no-unused-vars
+  3140:188    error    'exports' is defined but never used                                                                       no-unused-vars
+  3149:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  3162:96     error    'exports' is defined but never used                                                                       no-unused-vars
+  3181:3      error    Definition for rule 'es/no-array-from' was not found                                                      es/no-array-from
+  3181:3      warning  Unused eslint-disable directive (no problems were reported from 'no-throw-literal')
+  3183:10     error    'error' is defined but never used                                                                         no-unused-vars
+  3198:12     error    'error' is defined but never used                                                                         no-unused-vars
+  3202:71     error    'exports' is defined but never used                                                                       no-unused-vars
+  3212:74     error    'exports' is defined but never used                                                                       no-unused-vars
+  3229:12     error    'error' is defined but never used                                                                         no-unused-vars
+  3244:199    error    'exports' is defined but never used                                                                       no-unused-vars
+  3250:3      error    Definition for rule 'es/no-object-getprototypeof' was not found                                           es/no-object-getprototypeof
+  3254:58     error    'exports' is defined but never used                                                                       no-unused-vars
+  3272:212    error    'exports' is defined but never used                                                                       no-unused-vars
+  3284:151    error    'exports' is defined but never used                                                                       no-unused-vars
+  3294:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  3306:156    error    'exports' is defined but never used                                                                       no-unused-vars
+  3407:527    error    'exports' is defined but never used                                                                       no-unused-vars
+  3420:181    error    'exports' is defined but never used                                                                       no-unused-vars
+  3425:3      error    Definition for rule 'es/no-object-defineproperty' was not found                                           es/no-object-defineproperty
+  3429:58     error    'exports' is defined but never used                                                                       no-unused-vars
+  3441:89     error    'exports' is defined but never used                                                                       no-unused-vars
+  3478:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  3485:70     error    'exports' is defined but never used                                                                       no-unused-vars
+  3490:70     error    'exports' is defined but never used                                                                       no-unused-vars
+  3495:66     error    'exports' is defined but never used                                                                       no-unused-vars
+  3524:96     error    'exports' is defined but never used                                                                       no-unused-vars
+  3531:70     error    'exports' is defined but never used                                                                       no-unused-vars
+  3538:58     error    'exports' is defined but never used                                                                       no-unused-vars
+  3550:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  3654:396    error    'exports' is defined but never used                                                                       no-unused-vars
+  3658:12     error    'error' is defined but never used                                                                         no-unused-vars
+  3663:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  3669:1      error    Definition for rule 'es/no-reflect' was not found                                                         es/no-reflect
+  3674:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  3688:103    error    'exports' is defined but never used                                                                       no-unused-vars
+  3695:35     error    'exports' is defined but never used                                                                       no-unused-vars
+  3700:1      error    Definition for rule 'es/no-object-getownpropertydescriptor' was not found                                 es/no-object-getownpropertydescriptor
+  3714:100    error    'exports' is defined but never used                                                                       no-unused-vars
+  3728:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  3742:116    error    'exports' is defined but never used                                                                       no-unused-vars
+  3756:157    error    'exports' is defined but never used                                                                       no-unused-vars
+  3772:222    error    'exports' is defined but never used                                                                       no-unused-vars
+  3782:64     error    'exports' is defined but never used                                                                       no-unused-vars
+  3790:3      error    Definition for rule 'es/no-global-this' was not found                                                     es/no-global-this
+  3793:3      warning  Unused eslint-disable directive (no problems were reported from 'no-restricted-globals')
+  3796:3      warning  Unused eslint-disable directive (no problems were reported from 'no-new-func')
+  3799:59     error    'global' is not defined                                                                                   no-undef
+  3800:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  3812:104    error    'exports' is defined but never used                                                                       no-unused-vars
+  3815:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  3820:67     error    'exports' is defined but never used                                                                       no-unused-vars
+  3827:3      error    Definition for rule 'es/no-object-defineproperty' was not found                                           es/no-object-defineproperty
+  3833:131    error    'exports' is defined but never used                                                                       no-unused-vars
+  3851:155    error    'exports' is defined but never used                                                                       no-unused-vars
+  3867:138    error    'exports' is defined but never used                                                                       no-unused-vars
+  3938:343    error    'exports' is defined but never used                                                                       no-unused-vars
+  3950:101    error    'exports' is defined but never used                                                                       no-unused-vars
+  3955:1      error    Definition for rule 'es/no-array-isarray' was not found                                                   es/no-array-isarray
+  3960:65     error    'exports' is defined but never used                                                                       no-unused-vars
+  3967:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  3987:12     error    'error' is defined but never used                                                                         no-unused-vars
+  4004:12     error    'error' is defined but never used                                                                         no-unused-vars
+  4021:222    error    'exports' is defined but never used                                                                       no-unused-vars
+  4045:90     error    'exports' is defined but never used                                                                       no-unused-vars
+  4052:66     error    'exports' is defined but never used                                                                       no-unused-vars
+  4055:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  4071:203    error    'exports' is defined but never used                                                                       no-unused-vars
+  4096:125    error    'exports' is defined but never used                                                                       no-unused-vars
+  4113:1      error    Definition for rule 'es/no-array-prototype-keys' was not found                                            es/no-array-prototype-keys
+  4148:45     error    'exports' is defined but never used                                                                       no-unused-vars
+  4157:64     error    'exports' is defined but never used                                                                       no-unused-vars
+  4158:1      error    Definition for rule 'es/no-symbol' was not found                                                          es/no-symbol
+  4162:1      error    Definition for rule 'es/no-object-getownpropertysymbols' was not found                                    es/no-object-getownpropertysymbols
+  4172:95     error    'exports' is defined but never used                                                                       no-unused-vars
+  4181:126    error    'exports' is defined but never used                                                                       no-unused-vars
+  4205:216    error    'exports' is defined but never used                                                                       no-unused-vars
+  4262:12     error    'error' is defined but never used                                                                         no-unused-vars
+  4289:266    error    'exports' is defined but never used                                                                       no-unused-vars
+  4298:1      error    Definition for rule 'es/no-object-defineproperties' was not found                                         es/no-object-defineproperties
+  4318:1      error    Definition for rule 'es/no-object-defineproperty' was not found                                           es/no-object-defineproperty
+  4329:12     error    'error' is defined but never used                                                                         no-unused-vars
+  4345:1      error    Definition for rule 'es/no-object-getownpropertydescriptor' was not found                                 es/no-object-getownpropertydescriptor
+  4355:12     error    'error' is defined but never used                                                                         no-unused-vars
+  4359:333    error    'exports' is defined but never used                                                                       no-unused-vars
+  4360:1      error    Definition for rule 'es/no-object-getownpropertynames' was not found                                      es/no-object-getownpropertynames
+  4372:12     error    'error' is defined but never used                                                                         no-unused-vars
+  4392:1      error    Definition for rule 'es/no-object-getownpropertynames' was not found                                      es/no-object-getownpropertynames
+  4398:1      error    Definition for rule 'es/no-object-getownpropertysymbols' was not found                                    es/no-object-getownpropertysymbols
+  4401:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  4424:230    error    'exports' is defined but never used                                                                       no-unused-vars
+  4429:75     error    'exports' is defined but never used                                                                       no-unused-vars
+  4451:212    error    'exports' is defined but never used                                                                       no-unused-vars
+  4457:1      error    Definition for rule 'es/no-object-keys' was not found                                                     es/no-object-keys
+  4465:1      error    Definition for rule 'es/no-object-getownpropertydescriptor' was not found                                 es/no-object-getownpropertydescriptor
+  4478:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  4479:1      warning  Unused eslint-disable directive (no problems were reported from 'no-proto')
+  4487:1      error    Definition for rule 'es/no-object-setprototypeof' was not found                                           es/no-object-setprototypeof
+  4493:5      error    Definition for rule 'es/no-object-getownpropertydescriptor' was not found                                 es/no-object-getownpropertydescriptor
+  4497:12     error    'error' is defined but never used                                                                         no-unused-vars
+  4507:142    error    'exports' is defined but never used                                                                       no-unused-vars
+  4518:102    error    'exports' is defined but never used                                                                       no-unused-vars
+  4538:45     error    'exports' is defined but never used                                                                       no-unused-vars
+  4546:84     error    'exports' is defined but never used                                                                       no-unused-vars
+  4564:63     error    'exports' is defined but never used                                                                       no-unused-vars
+  4576:61     error    'exports' is defined but never used                                                                       no-unused-vars
+  4579:1      error    Definition for rule 'es/no-object-defineproperty' was not found                                           es/no-object-defineproperty
+  4585:12     error    'error' is defined but never used                                                                         no-unused-vars
+  4590:61     error    'exports' is defined but never used                                                                       no-unused-vars
+  4612:276    error    'exports' is defined but never used                                                                       no-unused-vars
+  4622:84     error    'exports' is defined but never used                                                                       no-unused-vars
+  4631:91     error    'exports' is defined but never used                                                                       no-unused-vars
+  4643:94     error    'exports' is defined but never used                                                                       no-unused-vars
+  4681:190    error    'exports' is defined but never used                                                                       no-unused-vars
+  4714:179    error    'exports' is defined but never used                                                                       no-unused-vars
+  4728:77     error    'exports' is defined but never used                                                                       no-unused-vars
+  4737:113    error    'exports' is defined but never used                                                                       no-unused-vars
+  4745:3      warning  Unused eslint-disable directive (no problems were reported from 'no-self-compare')
+  4749:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  4760:77     error    'exports' is defined but never used                                                                       no-unused-vars
+  4772:105    error    'exports' is defined but never used                                                                       no-unused-vars
+  4800:259    error    'exports' is defined but never used                                                                       no-unused-vars
+  4811:96     error    'exports' is defined but never used                                                                       no-unused-vars
+  4821:72     error    'exports' is defined but never used                                                                       no-unused-vars
+  4832:87     error    'exports' is defined but never used                                                                       no-unused-vars
+  4840:12     error    'error' is defined but never used                                                                         no-unused-vars
+  4845:61     error    'exports' is defined but never used                                                                       no-unused-vars
+  4856:75     error    'exports' is defined but never used                                                                       no-unused-vars
+  4857:1      error    Definition for rule 'es/no-symbol' was not found                                                          es/no-symbol
+  4869:72     error    'exports' is defined but never used                                                                       no-unused-vars
+  4895:216    error    'exports' is defined but never used                                                                       no-unused-vars
+  4900:29     error    'module' is defined but never used                                                                        no-unused-vars
+  4900:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  4965:426    error    'module' is defined but never used                                                                        no-unused-vars
+  4965:433    error    'exports' is defined but never used                                                                       no-unused-vars
+  4972:1      error    Definition for rule 'es/no-array-prototype-foreach' was not found                                         es/no-array-prototype-foreach
+  4977:86     error    'module' is defined but never used                                                                        no-unused-vars
+  4977:93     error    'exports' is defined but never used                                                                       no-unused-vars
+  4983:3      error    Definition for rule 'es/no-array-from' was not found                                                      es/no-array-from
+  4993:131    error    'module' is defined but never used                                                                        no-unused-vars
+  4993:138    error    'exports' is defined but never used                                                                       no-unused-vars
+  4995:1      error    Definition for rule 'es/no-array-prototype-indexof' was not found                                         es/no-array-prototype-indexof
+  5018:167    error    'module' is defined but never used                                                                        no-unused-vars
+  5018:174    error    'exports' is defined but never used                                                                       no-unused-vars
+  5028:88     error    'exports' is defined but never used                                                                       no-unused-vars
+  5089:10     error    'error' is defined but never used                                                                         no-unused-vars
+  5091:298    error    'module' is defined but never used                                                                        no-unused-vars
+  5091:305    error    'exports' is defined but never used                                                                       no-unused-vars
+  5143:436    error    'module' is defined but never used                                                                        no-unused-vars
+  5143:443    error    'exports' is defined but never used                                                                       no-unused-vars
+  5250:465    error    'module' is defined but never used                                                                        no-unused-vars
+  5250:472    error    'exports' is defined but never used                                                                       no-unused-vars
+  5258:83     error    'require' is defined but never used                                                                       no-unused-vars
+  5258:91     error    'module' is defined but never used                                                                        no-unused-vars
+  5258:98     error    'exports' is defined but never used                                                                       no-unused-vars
+  5261:29     error    'module' is defined but never used                                                                        no-unused-vars
+  5261:36     error    'exports' is defined but never used                                                                       no-unused-vars
+  5272:116    error    'module' is defined but never used                                                                        no-unused-vars
+  5272:123    error    'exports' is defined but never used                                                                       no-unused-vars
+  5285:38     error    'module' is defined but never used                                                                        no-unused-vars
+  5285:45     error    'exports' is defined but never used                                                                       no-unused-vars
+  5299:38     error    'module' is defined but never used                                                                        no-unused-vars
+  5299:45     error    'exports' is defined but never used                                                                       no-unused-vars
+  5331:161    error    'module' is defined but never used                                                                        no-unused-vars
+  5331:168    error    'exports' is defined but never used                                                                       no-unused-vars
+  5340:38     error    'module' is defined but never used                                                                        no-unused-vars
+  5340:45     error    'exports' is defined but never used                                                                       no-unused-vars
+  5347:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5347:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5354:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5354:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5361:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5361:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5686:1493   error    'module' is defined but never used                                                                        no-unused-vars
+  5686:1500   error    'exports' is defined but never used                                                                       no-unused-vars
+  5693:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5693:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5700:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5700:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5707:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5707:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5714:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5714:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5721:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5721:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5728:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5728:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5735:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5735:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5742:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5742:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5749:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5749:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5756:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5756:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5763:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5763:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5770:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5770:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5777:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5777:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5784:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5784:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5792:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5792:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5798:71     error    'module' is defined but never used                                                                        no-unused-vars
+  5798:78     error    'exports' is defined but never used                                                                       no-unused-vars
+  5818:269    error    'exports' is defined but never used                                                                       no-unused-vars
+  5823:60     error    'exports' is defined but never used                                                                       no-unused-vars
+  5828:64     error    'exports' is defined but never used                                                                       no-unused-vars
+  5833:75     error    'exports' is defined but never used                                                                       no-unused-vars
+  5839:112    error    'exports' is defined but never used                                                                       no-unused-vars
+  5844:65     error    'exports' is defined but never used                                                                       no-unused-vars
+  5849:64     error    'exports' is defined but never used                                                                       no-unused-vars
+  5869:229    error    'exports' is defined but never used                                                                       no-unused-vars
+  5874:67     error    'exports' is defined but never used                                                                       no-unused-vars
+  5879:64     error    'exports' is defined but never used                                                                       no-unused-vars
+  5884:63     error    'exports' is defined but never used                                                                       no-unused-vars
+  5889:63     error    'exports' is defined but never used                                                                       no-unused-vars
+  5894:72     error    'exports' is defined but never used                                                                       no-unused-vars
+  5899:56     error    'exports' is defined but never used                                                                       no-unused-vars
+  5905:105    error    'exports' is defined but never used                                                                       no-unused-vars
+
+E:\ai cv maker\.venv\Lib\site-packages\django\contrib\admin\static\admin\js\vendor\xregexp\xregexp.min.js
+   1:70      error  'module' is not defined                                                          no-undef
+   1:124     error  'define' is not defined                                                          no-undef
+   1:135     error  'define' is not defined                                                          no-undef
+   1:215     error  'global' is not defined                                                          no-undef
+   1:379     error  'require' is not defined                                                         no-undef
+   1:676     error  'require' is not defined                                                         no-undef
+   1:2460    error  Unsafe usage of ThrowStatement                                                   no-unsafe-finally
+   6:1377    error  Do not access Object.prototype method 'hasOwnProperty' from target object        no-prototype-builtins
+   6:1526    error  Do not access Object.prototype method 'hasOwnProperty' from target object        no-prototype-builtins
+  12:2999    error  Unsafe usage of ThrowStatement                                                   no-unsafe-finally
+  17:387     error  Unnecessary escape character: \}                                                 no-useless-escape
+  17:613     error  'u' is defined but never used                                                    no-unused-vars
+  17:5596    error  Unnecessary escape character: \[                                                 no-useless-escape
+  17:5758    error  Expected a conditional expression and instead saw an assignment                  no-cond-assign
+  17:6150    error  Expected a conditional expression and instead saw an assignment                  no-cond-assign
+  17:7228    error  Do not access Object.prototype method 'hasOwnProperty' from target object        no-prototype-builtins
+  17:13577   error  Unnecessary escape character: \$                                                 no-useless-escape
+  17:21441   error  Unnecessary escape character: \$                                                 no-useless-escape
+  17:21530   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:21632   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:21690   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:21765   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:21894   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:21965   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22087   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22125   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22175   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22281   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22453   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22626   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22721   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22840   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22885   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22904   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:22956   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:23130   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:23231   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:23348   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:23419   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:23470   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:23603   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:23648   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:23673   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:23717   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:24020   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:24215   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:24252   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:24271   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:24349   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:24511   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:24563   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:24667   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:24918   error  Unexpected joined character sequence in character class                          no-misleading-character-class
+  17:24967   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:25189   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:25306   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:25384   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:25681   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:25707   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:25765   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:26262   error  Unexpected combined character in character class                                 no-misleading-character-class
+  17:32377   error  't' is defined but never used                                                    no-unused-vars
+  17:32483   error  't' is defined but never used                                                    no-unused-vars
+  17:32597   error  't' is defined but never used                                                    no-unused-vars
+  17:32713   error  't' is defined but never used                                                    no-unused-vars
+  17:32827   error  't' is defined but never used                                                    no-unused-vars
+  17:32948   error  't' is defined but never used                                                    no-unused-vars
+  17:33069   error  't' is defined but never used                                                    no-unused-vars
+  17:33184   error  't' is defined but never used                                                    no-unused-vars
+  17:33297   error  't' is defined but never used                                                    no-unused-vars
+  17:33410   error  't' is defined but never used                                                    no-unused-vars
+  17:33541   error  't' is defined but never used                                                    no-unused-vars
+  17:33646   error  't' is defined but never used                                                    no-unused-vars
+  17:33745   error  't' is defined but never used                                                    no-unused-vars
+  17:33855   error  't' is defined but never used                                                    no-unused-vars
+  17:33973   error  't' is defined but never used                                                    no-unused-vars
+  17:34101   error  't' is defined but never used                                                    no-unused-vars
+  17:34219   error  't' is defined but never used                                                    no-unused-vars
+  17:34321   error  't' is defined but never used                                                    no-unused-vars
+  17:34531   error  't' is defined but never used                                                    no-unused-vars
+  17:34771   error  't' is defined but never used                                                    no-unused-vars
+  17:34931   error  't' is defined but never used                                                    no-unused-vars
+  17:35334   error  Unsafe usage of ThrowStatement                                                   no-unsafe-finally
+  17:35526   error  't' is defined but never used                                                    no-unused-vars
+  17:35803   error  't' is defined but never used                                                    no-unused-vars
+  17:36202   error  't' is defined but never used                                                    no-unused-vars
+  17:36864   error  't' is defined but never used                                                    no-unused-vars
+  17:36965   error  't' is defined but never used                                                    no-unused-vars
+  17:37074   error  't' is defined but never used                                                    no-unused-vars
+  17:37187   error  't' is defined but never used                                                    no-unused-vars
+  17:37296   error  't' is defined but never used                                                    no-unused-vars
+  17:37389   error  't' is defined but never used                                                    no-unused-vars
+  17:37639   error  't' is defined but never used                                                    no-unused-vars
+  17:37823   error  't' is defined but never used                                                    no-unused-vars
+  17:38034   error  't' is defined but never used                                                    no-unused-vars
+  17:38250   error  't' is defined but never used                                                    no-unused-vars
+  17:38466   error  't' is defined but never used                                                    no-unused-vars
+  17:38674   error  't' is defined but never used                                                    no-unused-vars
+  17:38879   error  't' is defined but never used                                                    no-unused-vars
+  17:39138   error  't' is defined but never used                                                    no-unused-vars
+  17:39412   error  't' is defined but never used                                                    no-unused-vars
+  17:39651   error  't' is defined but never used                                                    no-unused-vars
+  17:39931   error  't' is defined but never used                                                    no-unused-vars
+  17:40201   error  't' is defined but never used                                                    no-unused-vars
+  17:40467   error  't' is defined but never used                                                    no-unused-vars
+  17:40683   error  't' is defined but never used                                                    no-unused-vars
+  17:40974   error  't' is defined but never used                                                    no-unused-vars
+  17:41131   error  't' is defined but never used                                                    no-unused-vars
+  17:41404   error  't' is defined but never used                                                    no-unused-vars
+  17:43104   error  't' is defined but never used                                                    no-unused-vars
+  17:43204   error  't' is defined but never used                                                    no-unused-vars
+  17:43312   error  't' is defined but never used                                                    no-unused-vars
+  17:43424   error  't' is defined but never used                                                    no-unused-vars
+  17:43532   error  't' is defined but never used                                                    no-unused-vars
+  17:44245   error  't' is defined but never used                                                    no-unused-vars
+  17:44545   error  't' is defined but never used                                                    no-unused-vars
+  17:44819   error  't' is defined but never used                                                    no-unused-vars
+  17:44867   error  't' is defined but never used                                                    no-unused-vars
+  17:45106   error  't' is defined but never used                                                    no-unused-vars
+  17:45420   error  't' is defined but never used                                                    no-unused-vars
+  17:46674   error  't' is defined but never used                                                    no-unused-vars
+  17:47194   error  't' is defined but never used                                                    no-unused-vars
+  17:48281   error  't' is defined but never used                                                    no-unused-vars
+  17:48663   error  't' is defined but never used                                                    no-unused-vars
+  17:48857   error  't' is defined but never used                                                    no-unused-vars
+  17:49320   error  't' is defined but never used                                                    no-unused-vars
+  17:49452   error  't' is defined but never used                                                    no-unused-vars
+  17:50001   error  't' is defined but never used                                                    no-unused-vars
+  17:50505   error  't' is defined but never used                                                    no-unused-vars
+  17:50676   error  't' is defined but never used                                                    no-unused-vars
+  17:50919   error  't' is defined but never used                                                    no-unused-vars
+  17:51128   error  'u' is defined but never used                                                    no-unused-vars
+  17:51130   error  Empty block statement                                                            no-empty
+  17:51268   error  'u' is defined but never used                                                    no-unused-vars
+  17:51270   error  Empty block statement                                                            no-empty
+  17:51340   error  't' is defined but never used                                                    no-unused-vars
+  17:51524   error  't' is defined but never used                                                    no-unused-vars
+  17:51914   error  'u' is defined but never used                                                    no-unused-vars
+  17:51916   error  Empty block statement                                                            no-empty
+  17:52173   error  't' is defined but never used                                                    no-unused-vars
+  17:52372   error  't' is defined but never used                                                    no-unused-vars
+  17:52948   error  't' is defined but never used                                                    no-unused-vars
+  17:53300   error  't' is defined but never used                                                    no-unused-vars
+  17:53420   error  't' is defined but never used                                                    no-unused-vars
+  17:53777   error  't' is defined but never used                                                    no-unused-vars
+  17:55920   error  't' is defined but never used                                                    no-unused-vars
+  17:56331   error  't' is defined but never used                                                    no-unused-vars
+  17:56505   error  't' is defined but never used                                                    no-unused-vars
+  17:56739   error  't' is defined but never used                                                    no-unused-vars
+  17:57276   error  't' is defined but never used                                                    no-unused-vars
+  17:57424   error  't' is defined but never used                                                    no-unused-vars
+  17:57559   error  't' is defined but never used                                                    no-unused-vars
+  17:57693   error  't' is defined but never used                                                    no-unused-vars
+  17:58065   error  't' is defined but never used                                                    no-unused-vars
+  17:58218   error  't' is defined but never used                                                    no-unused-vars
+  17:58342   error  't' is defined but never used                                                    no-unused-vars
+  17:58487   error  't' is defined but never used                                                    no-unused-vars
+  17:60042   error  't' is defined but never used                                                    no-unused-vars
+  17:60089   error  'u' is defined but never used                                                    no-unused-vars
+  17:60125   error  't' is defined but never used                                                    no-unused-vars
+  17:60308   error  't' is defined but never used                                                    no-unused-vars
+  17:60589   error  't' is defined but never used                                                    no-unused-vars
+  17:60711   error  't' is defined but never used                                                    no-unused-vars
+  17:61077   error  't' is defined but never used                                                    no-unused-vars
+  17:61266   error  't' is defined but never used                                                    no-unused-vars
+  17:61617   error  't' is defined but never used                                                    no-unused-vars
+  17:61983   error  't' is defined but never used                                                    no-unused-vars
+  17:62524   error  't' is defined but never used                                                    no-unused-vars
+  17:62676   error  't' is defined but never used                                                    no-unused-vars
+  17:63022   error  'global' is not defined                                                          no-undef
+  17:63120   error  't' is defined but never used                                                    no-unused-vars
+  17:63377   error  't' is defined but never used                                                    no-unused-vars
+  17:63416   error  't' is defined but never used                                                    no-unused-vars
+  17:63552   error  't' is defined but never used                                                    no-unused-vars
+  17:63886   error  't' is defined but never used                                                    no-unused-vars
+  17:64083   error  Do not access Object.prototype method 'propertyIsEnumerable' from target object  no-prototype-builtins
+  17:64301   error  't' is defined but never used                                                    no-unused-vars
+  17:64652   error  't' is defined but never used                                                    no-unused-vars
+  17:65961   error  't' is defined but never used                                                    no-unused-vars
+  17:66224   error  't' is defined but never used                                                    no-unused-vars
+  17:66381   error  't' is defined but never used                                                    no-unused-vars
+  17:66457   error  't' is defined but never used                                                    no-unused-vars
+  17:66845   error  'u' is defined but never used                                                    no-unused-vars
+  17:67032   error  'u' is defined but never used                                                    no-unused-vars
+  17:67362   error  't' is defined but never used                                                    no-unused-vars
+  17:67761   error  't' is defined but never used                                                    no-unused-vars
+  17:67915   error  't' is defined but never used                                                    no-unused-vars
+  17:67954   error  't' is defined but never used                                                    no-unused-vars
+  17:68449   error  't' is defined but never used                                                    no-unused-vars
+  17:68839   error  't' is defined but never used                                                    no-unused-vars
+  17:69686   error  't' is defined but never used                                                    no-unused-vars
+  17:69816   error  't' is defined but never used                                                    no-unused-vars
+  17:70115   error  't' is defined but never used                                                    no-unused-vars
+  17:70382   error  't' is defined but never used                                                    no-unused-vars
+  17:71007   error  't' is defined but never used                                                    no-unused-vars
+  17:71513   error  'ActiveXObject' is not defined                                                   no-undef
+  17:71545   error  'u' is defined but never used                                                    no-unused-vars
+  17:71547   error  Empty block statement                                                            no-empty
+  17:72408   error  't' is defined but never used                                                    no-unused-vars
+  17:73219   error  'u' is defined but never used                                                    no-unused-vars
+  17:73221   error  Empty block statement                                                            no-empty
+  17:73934   error  'u' is defined but never used                                                    no-unused-vars
+  17:73936   error  Empty block statement                                                            no-empty
+  17:74296   error  't' is defined but never used                                                    no-unused-vars
+  17:74667   error  'u' is defined but never used                                                    no-unused-vars
+  17:75214   error  't' is defined but never used                                                    no-unused-vars
+  17:75838   error  't' is defined but never used                                                    no-unused-vars
+  17:75979   error  't' is defined but never used                                                    no-unused-vars
+  17:76531   error  't' is defined but never used                                                    no-unused-vars
+  17:76969   error  't' is defined but never used                                                    no-unused-vars
+  17:77276   error  'u' is defined but never used                                                    no-unused-vars
+  17:77278   error  Empty block statement                                                            no-empty
+  17:77499   error  't' is defined but never used                                                    no-unused-vars
+  17:77752   error  't' is defined but never used                                                    no-unused-vars
+  17:78346   error  't' is defined but never used                                                    no-unused-vars
+  17:78536   error  't' is defined but never used                                                    no-unused-vars
+  17:78808   error  't' is defined but never used                                                    no-unused-vars
+  17:78978   error  't' is defined but never used                                                    no-unused-vars
+  17:79115   error  't' is defined but never used                                                    no-unused-vars
+  17:79183   error  't' is defined but never used                                                    no-unused-vars
+  17:79842   error  't' is defined but never used                                                    no-unused-vars
+  17:80031   error  't' is defined but never used                                                    no-unused-vars
+  17:80225   error  't' is defined but never used                                                    no-unused-vars
+  17:80549   error  't' is defined but never used                                                    no-unused-vars
+  17:81230   error  't' is defined but never used                                                    no-unused-vars
+  17:81803   error  't' is defined but never used                                                    no-unused-vars
+  17:82002   error  't' is defined but never used                                                    no-unused-vars
+  17:82227   error  't' is defined but never used                                                    no-unused-vars
+  17:82348   error  't' is defined but never used                                                    no-unused-vars
+  17:82534   error  't' is defined but never used                                                    no-unused-vars
+  17:82754   error  't' is defined but never used                                                    no-unused-vars
+  17:83493   error  't' is defined but never used                                                    no-unused-vars
+  17:83708   error  't' is defined but never used                                                    no-unused-vars
+  17:83872   error  't' is defined but never used                                                    no-unused-vars
+  17:84134   error  't' is defined but never used                                                    no-unused-vars
+  17:84219   error  'u' is defined but never used                                                    no-unused-vars
+  17:84287   error  't' is defined but never used                                                    no-unused-vars
+  17:84509   error  't' is defined but never used                                                    no-unused-vars
+  17:84775   error  't' is defined but never used                                                    no-unused-vars
+  17:85365   error  't' is defined but never used                                                    no-unused-vars
+  17:85447   error  'd' is defined but never used                                                    no-unused-vars
+  17:85449   error  't' is defined but never used                                                    no-unused-vars
+  17:86216   error  'u' is defined but never used                                                    no-unused-vars
+  17:86883   error  'd' is defined but never used                                                    no-unused-vars
+  17:86885   error  't' is defined but never used                                                    no-unused-vars
+  17:87107   error  'd' is defined but never used                                                    no-unused-vars
+  17:87109   error  't' is defined but never used                                                    no-unused-vars
+  17:87421   error  'd' is defined but never used                                                    no-unused-vars
+  17:87423   error  't' is defined but never used                                                    no-unused-vars
+  17:87965   error  'd' is defined but never used                                                    no-unused-vars
+  17:87967   error  't' is defined but never used                                                    no-unused-vars
+  17:88133   error  't' is defined but never used                                                    no-unused-vars
+  17:88914   error  'u' is defined but never used                                                    no-unused-vars
+  17:88916   error  Empty block statement                                                            no-empty
+  17:89209   error  'd' is defined but never used                                                    no-unused-vars
+  17:89211   error  't' is defined but never used                                                    no-unused-vars
+  17:90478   error  'd' is defined but never used                                                    no-unused-vars
+  17:90480   error  't' is defined but never used                                                    no-unused-vars
+  17:92313   error  'd' is defined but never used                                                    no-unused-vars
+  17:92315   error  't' is defined but never used                                                    no-unused-vars
+  17:92484   error  'u' is defined but never used                                                    no-unused-vars
+  17:92486   error  'd' is defined but never used                                                    no-unused-vars
+  17:92488   error  't' is defined but never used                                                    no-unused-vars
+  17:92513   error  'd' is defined but never used                                                    no-unused-vars
+  17:92515   error  't' is defined but never used                                                    no-unused-vars
+  17:92755   error  'd' is defined but never used                                                    no-unused-vars
+  17:92757   error  't' is defined but never used                                                    no-unused-vars
+  17:93120   error  'd' is defined but never used                                                    no-unused-vars
+  17:93122   error  't' is defined but never used                                                    no-unused-vars
+  17:93467   error  'd' is defined but never used                                                    no-unused-vars
+  17:93469   error  't' is defined but never used                                                    no-unused-vars
+  17:94048   error  'd' is defined but never used                                                    no-unused-vars
+  17:94050   error  't' is defined but never used                                                    no-unused-vars
+  17:94249   error  'd' is defined but never used                                                    no-unused-vars
+  17:94251   error  't' is defined but never used                                                    no-unused-vars
+  17:94375   error  'd' is defined but never used                                                    no-unused-vars
+  17:94377   error  't' is defined but never used                                                    no-unused-vars
+  17:94508   error  'd' is defined but never used                                                    no-unused-vars
+  17:94510   error  't' is defined but never used                                                    no-unused-vars
+  17:94631   error  'd' is defined but never used                                                    no-unused-vars
+  17:94633   error  't' is defined but never used                                                    no-unused-vars
+  17:99361   error  't' is defined but never used                                                    no-unused-vars
+  17:99561   error  'u' is defined but never used                                                    no-unused-vars
+  17:101086  error  'd' is defined but never used                                                    no-unused-vars
+  17:101088  error  't' is defined but never used                                                    no-unused-vars
+  17:101209  error  'd' is defined but never used                                                    no-unused-vars
+  17:101211  error  't' is defined but never used                                                    no-unused-vars
+  17:101329  error  'd' is defined but never used                                                    no-unused-vars
+  17:101331  error  't' is defined but never used                                                    no-unused-vars
+  17:101451  error  'd' is defined but never used                                                    no-unused-vars
+  17:101453  error  't' is defined but never used                                                    no-unused-vars
+  17:101572  error  'd' is defined but never used                                                    no-unused-vars
+  17:101574  error  't' is defined but never used                                                    no-unused-vars
+  17:101694  error  'd' is defined but never used                                                    no-unused-vars
+  17:101696  error  't' is defined but never used                                                    no-unused-vars
+  17:101814  error  'd' is defined but never used                                                    no-unused-vars
+  17:101816  error  't' is defined but never used                                                    no-unused-vars
+  17:101940  error  'd' is defined but never used                                                    no-unused-vars
+  17:101942  error  't' is defined but never used                                                    no-unused-vars
+  17:102066  error  'd' is defined but never used                                                    no-unused-vars
+  17:102068  error  't' is defined but never used                                                    no-unused-vars
+  17:102192  error  'd' is defined but never used                                                    no-unused-vars
+  17:102194  error  't' is defined but never used                                                    no-unused-vars
+  17:102319  error  'd' is defined but never used                                                    no-unused-vars
+  17:102321  error  't' is defined but never used                                                    no-unused-vars
+  17:102441  error  'd' is defined but never used                                                    no-unused-vars
+  17:102443  error  't' is defined but never used                                                    no-unused-vars
+  17:102563  error  'd' is defined but never used                                                    no-unused-vars
+  17:102565  error  't' is defined but never used                                                    no-unused-vars
+  17:102686  error  'd' is defined but never used                                                    no-unused-vars
+  17:102688  error  't' is defined but never used                                                    no-unused-vars
+  17:102811  error  'd' is defined but never used                                                    no-unused-vars
+  17:102813  error  't' is defined but never used                                                    no-unused-vars
+  17:102938  error  'd' is defined but never used                                                    no-unused-vars
+  17:102940  error  't' is defined but never used                                                    no-unused-vars
+  17:103063  error  'd' is defined but never used                                                    no-unused-vars
+  17:103065  error  't' is defined but never used                                                    no-unused-vars
+  17:103665  error  't' is defined but never used                                                    no-unused-vars
+  17:103758  error  't' is defined but never used                                                    no-unused-vars
+  17:103859  error  't' is defined but never used                                                    no-unused-vars
+  17:103982  error  't' is defined but never used                                                    no-unused-vars
+  17:104178  error  't' is defined but never used                                                    no-unused-vars
+  17:104281  error  't' is defined but never used                                                    no-unused-vars
+  17:104382  error  't' is defined but never used                                                    no-unused-vars
+  17:104943  error  't' is defined but never used                                                    no-unused-vars
+  17:105050  error  't' is defined but never used                                                    no-unused-vars
+  17:105151  error  't' is defined but never used                                                    no-unused-vars
+  17:105250  error  't' is defined but never used                                                    no-unused-vars
+  17:105349  error  't' is defined but never used                                                    no-unused-vars
+  17:105466  error  't' is defined but never used                                                    no-unused-vars
+  17:105551  error  't' is defined but never used                                                    no-unused-vars
+  17:105733  error  't' is defined but never used                                                    no-unused-vars
+
+E:\ai cv maker\.venv\Lib\site-packages\django\views\templates\i18n_catalog.js
+  1:2  error  Parsing error: Unexpected token %
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\docs\js\api.js
+   19:34  error  '$1' is defined but never used                                             no-unused-vars
+   22:34  error  '$1' is defined but never used                                             no-unused-vars
+   25:34  error  '$1' is defined but never used                                             no-unused-vars
+   51:16  error  'j' is already defined                                                     no-redeclare
+   66:1   error  '$' is not defined                                                         no-undef
+   67:33  error  '$' is not defined                                                         no-undef
+   68:22  error  '$' is not defined                                                         no-undef
+   69:25  error  '$' is not defined                                                         no-undef
+   70:25  error  '$' is not defined                                                         no-undef
+   71:27  error  '$' is not defined                                                         no-undef
+   74:3   error  '$' is not defined                                                         no-undef
+   76:29  error  '$' is not defined                                                         no-undef
+   77:29  error  '$' is not defined                                                         no-undef
+   84:5   error  '$' is not defined                                                         no-undef
+   86:23  error  '$' is not defined                                                         no-undef
+   92:3   error  '$' is not defined                                                         no-undef
+   95:17  error  '$' is not defined                                                         no-undef
+  122:13  error  'value' is already defined                                                 no-redeclare
+  127:13  error  'value' is already defined                                                 no-redeclare
+  137:18  error  'err' is defined but never used                                            no-unused-vars
+  145:44  error  'index' is defined but never used                                          no-unused-vars
+  147:18  error  '$' is not defined                                                         no-undef
+  148:19  error  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+  243:3   error  '$' is not defined                                                         no-undef
+  244:25  error  '$' is not defined                                                         no-undef
+  248:23  error  '$' is not defined                                                         no-undef
+  250:5   error  '$' is not defined                                                         no-undef
+  271:3   error  '$' is not defined                                                         no-undef
+  273:17  error  '$' is not defined                                                         no-undef
+  288:3   error  '$' is not defined                                                         no-undef
+  290:17  error  '$' is not defined                                                         no-undef
+  305:3   error  '$' is not defined                                                         no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\docs\js\highlight.pack.js
+  1:44      error  'exports' is not defined                                                   no-undef
+  1:99      error  'define' is not defined                                                    no-undef
+  1:111     error  'define' is not defined                                                    no-undef
+  1:2958    error  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+  1:5226    error  Unnecessary escape character: \/                                           no-useless-escape
+  1:7371    error  'hljs' is not defined                                                      no-undef
+  1:8663    error  'hljs' is not defined                                                      no-undef
+  1:14272   error  'hljs' is not defined                                                      no-undef
+  1:15672   error  Unnecessary escape character: \(                                           no-useless-escape
+  1:15824   error  Unnecessary escape character: \[                                           no-useless-escape
+  1:15861   error  'hljs' is not defined                                                      no-undef
+  1:21766   error  'hljs' is not defined                                                      no-undef
+  1:38237   error  'hljs' is not defined                                                      no-undef
+  1:40162   error  'hljs' is not defined                                                      no-undef
+  1:43825   error  'hljs' is not defined                                                      no-undef
+  1:44733   error  'hljs' is not defined                                                      no-undef
+  1:45942   error  Unnecessary escape character: \(                                           no-useless-escape
+  1:46039   error  Unnecessary escape character: \[                                           no-useless-escape
+  1:46076   error  Unnecessary escape character: \[                                           no-useless-escape
+  1:46146   error  'hljs' is not defined                                                      no-undef
+  1:46632   error  'hljs' is not defined                                                      no-undef
+  1:47276   error  'hljs' is not defined                                                      no-undef
+  1:47323   error  's' is defined but never used                                              no-unused-vars
+  1:47408   error  'hljs' is not defined                                                      no-undef
+  1:48841   error  'hljs' is not defined                                                      no-undef
+  1:49908   error  'hljs' is not defined                                                      no-undef
+  1:50318   error  'hljs' is not defined                                                      no-undef
+  1:50749   error  'hljs' is not defined                                                      no-undef
+  1:50881   error  Unnecessary escape character: \.                                           no-useless-escape
+  1:52359   error  Unnecessary escape character: \.                                           no-useless-escape
+  1:52604   error  'hljs' is not defined                                                      no-undef
+  1:53920   error  'hljs' is not defined                                                      no-undef
+  1:54522   error  'hljs' is not defined                                                      no-undef
+  1:56065   error  'hljs' is not defined                                                      no-undef
+  1:56307   error  Unnecessary escape character: \[                                           no-useless-escape
+  1:56330   error  Unnecessary escape character: \[                                           no-useless-escape
+  1:56358   error  Unnecessary escape character: \[                                           no-useless-escape
+  1:56423   error  Unnecessary escape character: \[                                           no-useless-escape
+  1:56514   error  Unnecessary escape character: \[                                           no-useless-escape
+  1:56868   error  'hljs' is not defined                                                      no-undef
+  1:57899   error  'hljs' is not defined                                                      no-undef
+  1:58823   error  'hljs' is not defined                                                      no-undef
+  1:59321   error  'hljs' is not defined                                                      no-undef
+  1:59865   error  'hljs' is not defined                                                      no-undef
+  1:59907   error  'e' is defined but never used                                              no-unused-vars
+  1:60612   error  'hljs' is not defined                                                      no-undef
+  1:61336   error  'hljs' is not defined                                                      no-undef
+  1:65538   error  'hljs' is not defined                                                      no-undef
+  1:66669   error  'hljs' is not defined                                                      no-undef
+  1:69813   error  'hljs' is not defined                                                      no-undef
+  1:70886   error  'hljs' is not defined                                                      no-undef
+  1:71137   error  Unnecessary escape character: \-                                           no-useless-escape
+  1:71139   error  Unnecessary escape character: \-                                           no-useless-escape
+  1:71162   error  'hljs' is not defined                                                      no-undef
+  1:71402   error  'hljs' is not defined                                                      no-undef
+  1:71749   error  'hljs' is not defined                                                      no-undef
+  1:72002   error  Unnecessary escape character: \.                                           no-useless-escape
+  1:72004   error  Unnecessary escape character: \-                                           no-useless-escape
+  1:74121   error  'hljs' is not defined                                                      no-undef
+  1:75530   error  'hljs' is not defined                                                      no-undef
+  1:75687   error  'hljs' is not defined                                                      no-undef
+  1:77942   error  'hljs' is not defined                                                      no-undef
+  1:78872   error  'hljs' is not defined                                                      no-undef
+  1:79789   error  'hljs' is not defined                                                      no-undef
+  1:82577   error  'hljs' is not defined                                                      no-undef
+  1:99005   error  'hljs' is not defined                                                      no-undef
+  1:100262  error  'hljs' is not defined                                                      no-undef
+  1:101533  error  Unnecessary escape character: \(                                           no-useless-escape
+  1:101535  error  Unnecessary escape character: \$                                           no-useless-escape
+  1:101604  error  Unnecessary escape character: \.                                           no-useless-escape
+  1:101665  error  'hljs' is not defined                                                      no-undef
+  1:102408  error  Unnecessary escape character: \[                                           no-useless-escape
+  1:102717  error  'hljs' is not defined                                                      no-undef
+  1:109589  error  'hljs' is not defined                                                      no-undef
+  1:110371  error  'hljs' is not defined                                                      no-undef
+  1:110850  error  'hljs' is not defined                                                      no-undef
+  1:111636  error  'hljs' is not defined                                                      no-undef
+  1:120123  error  'hljs' is not defined                                                      no-undef
+  1:123139  error  'hljs' is not defined                                                      no-undef
+  1:123812  error  'hljs' is not defined                                                      no-undef
+  1:125363  error  'hljs' is not defined                                                      no-undef
+  1:126441  error  'hljs' is not defined                                                      no-undef
+  1:127141  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:128123  error  Unnecessary escape character: \[                                           no-useless-escape
+  1:128160  error  Unnecessary escape character: \[                                           no-useless-escape
+  1:128230  error  'hljs' is not defined                                                      no-undef
+  1:128973  error  'hljs' is not defined                                                      no-undef
+  1:129987  error  'hljs' is not defined                                                      no-undef
+  1:130241  error  Unnecessary escape character: \.                                           no-useless-escape
+  1:131302  error  'hljs' is not defined                                                      no-undef
+  1:132666  error  'hljs' is not defined                                                      no-undef
+  1:133296  error  Unnecessary escape character: \(                                           no-useless-escape
+  1:133308  error  Unnecessary escape character: \(                                           no-useless-escape
+  1:133448  error  Unnecessary escape character: \(                                           no-useless-escape
+  1:133494  error  Unnecessary escape character: \)                                           no-useless-escape
+  1:133568  error  Unnecessary escape character: \{                                           no-useless-escape
+  1:133686  error  Unnecessary escape character: \(                                           no-useless-escape
+  1:133821  error  'hljs' is not defined                                                      no-undef
+  1:138685  error  'hljs' is not defined                                                      no-undef
+  1:138825  error  Unnecessary escape character: \_                                           no-useless-escape
+  1:138827  error  Unnecessary escape character: \.                                           no-useless-escape
+  1:138829  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:139047  error  Unnecessary escape character: \/                                           no-useless-escape
+  1:139078  error  Unnecessary escape character: \#                                           no-useless-escape
+  1:139207  error  Unnecessary escape character: \_                                           no-useless-escape
+  1:139211  error  Unnecessary escape character: \+                                           no-useless-escape
+  1:139213  error  Unnecessary escape character: \(                                           no-useless-escape
+  1:139215  error  Unnecessary escape character: \)                                           no-useless-escape
+  1:139472  error  'hljs' is not defined                                                      no-undef
+  1:143751  error  'hljs' is not defined                                                      no-undef
+  1:145113  error  'hljs' is not defined                                                      no-undef
+  1:145557  error  'hljs' is not defined                                                      no-undef
+  1:164407  error  'hljs' is not defined                                                      no-undef
+  1:164983  error  'hljs' is not defined                                                      no-undef
+  1:166968  error  'hljs' is not defined                                                      no-undef
+  1:168244  error  Unnecessary escape character: \(                                           no-useless-escape
+  1:168439  error  'hljs' is not defined                                                      no-undef
+  1:168483  error  'e' is defined but never used                                              no-unused-vars
+  1:168880  error  'hljs' is not defined                                                      no-undef
+  1:170784  error  'hljs' is not defined                                                      no-undef
+  1:170821  error  'u' is defined but never used                                              no-unused-vars
+  1:170837  error  Unexpected control character(s) in regular expression: \x01                no-control-regex
+  1:170858  error  Unexpected control character(s) in regular expression: \x01                no-control-regex
+  1:170899  error  Unexpected control character(s) in regular expression: \x01                no-control-regex
+  1:170923  error  Unexpected control character(s) in regular expression: \x01                no-control-regex
+  1:170983  error  Unexpected control character(s) in regular expression: \x01                no-control-regex
+  1:171039  error  'hljs' is not defined                                                      no-undef
+  1:174231  error  'hljs' is not defined                                                      no-undef
+  1:175950  error  Unnecessary escape character: \$                                           no-useless-escape
+  1:176002  error  Unnecessary escape character: \$                                           no-useless-escape
+  1:176920  error  'hljs' is not defined                                                      no-undef
+  1:177774  error  'hljs' is not defined                                                      no-undef
+  1:185466  error  'hljs' is not defined                                                      no-undef
+  1:185923  error  'hljs' is not defined                                                      no-undef
+  1:188980  error  'hljs' is not defined                                                      no-undef
+  1:189711  error  'hljs' is not defined                                                      no-undef
+  1:189749  error  't' is defined but never used                                              no-unused-vars
+  1:190084  error  'hljs' is not defined                                                      no-undef
+  1:191861  error  'hljs' is not defined                                                      no-undef
+  1:192758  error  Unnecessary escape character: \[                                           no-useless-escape
+  1:192875  error  Unnecessary escape character: \)                                           no-useless-escape
+  1:192988  error  Unnecessary escape character: \[                                           no-useless-escape
+  1:193105  error  Unnecessary escape character: \[                                           no-useless-escape
+  1:193196  error  Unnecessary escape character: \[                                           no-useless-escape
+  1:193306  error  Unnecessary escape character: \)                                           no-useless-escape
+  1:193335  error  Unnecessary escape character: \{                                           no-useless-escape
+  1:193534  error  'hljs' is not defined                                                      no-undef
+  1:194727  error  'hljs' is not defined                                                      no-undef
+  1:195604  error  'hljs' is not defined                                                      no-undef
+  1:196234  error  'hljs' is not defined                                                      no-undef
+  1:196687  error  'hljs' is not defined                                                      no-undef
+  1:196725  error  'e' is defined but never used                                              no-unused-vars
+  1:196785  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196852  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196854  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196856  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196869  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196871  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196873  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196875  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196947  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196949  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:196951  error  Unnecessary escape character: \-                                           no-useless-escape
+  1:197122  error  'hljs' is not defined                                                      no-undef
+  1:197530  error  'hljs' is not defined                                                      no-undef
+  1:199100  error  'hljs' is not defined                                                      no-undef
+  1:200332  error  'hljs' is not defined                                                      no-undef
+  1:201683  error  'hljs' is not defined                                                      no-undef
+  1:202707  error  'hljs' is not defined                                                      no-undef
+  1:204285  error  'hljs' is not defined                                                      no-undef
+  1:207047  error  'hljs' is not defined                                                      no-undef
+  1:208540  error  'hljs' is not defined                                                      no-undef
+  1:209194  error  Unnecessary escape character: \/                                           no-useless-escape
+  1:209424  error  Unnecessary escape character: \?                                           no-useless-escape
+  1:209461  error  Unnecessary escape character: \:                                           no-useless-escape
+  1:209512  error  'hljs' is not defined                                                      no-undef
+  1:210167  error  'hljs' is not defined                                                      no-undef
+  1:210992  error  'hljs' is not defined                                                      no-undef
+  2:91      error  'hljs' is not defined                                                      no-undef
+  2:899     error  'hljs' is not defined                                                      no-undef
+  2:1959    error  'hljs' is not defined                                                      no-undef
+  2:2978    error  'hljs' is not defined                                                      no-undef
+  2:3335    error  'hljs' is not defined                                                      no-undef
+  2:3592    error  Unnecessary escape character: \/                                           no-useless-escape
+  2:4094    error  Unnecessary escape character: \/                                           no-useless-escape
+  2:4119    error  'hljs' is not defined                                                      no-undef
+  2:4638    error  'hljs' is not defined                                                      no-undef
+  2:5382    error  'hljs' is not defined                                                      no-undef
+  2:6706    error  'hljs' is not defined                                                      no-undef
+  2:11207   error  'hljs' is not defined                                                      no-undef
+  2:12636   error  'hljs' is not defined                                                      no-undef
+  2:13764   error  'hljs' is not defined                                                      no-undef
+  2:16442   error  'hljs' is not defined                                                      no-undef
+  2:16733   error  Unnecessary escape character: \'                                           no-useless-escape
+  2:16738   error  Unnecessary escape character: \'                                           no-useless-escape
+  2:16765   error  Unnecessary escape character: \'                                           no-useless-escape
+  2:16878   error  'hljs' is not defined                                                      no-undef
+  2:18516   error  'hljs' is not defined                                                      no-undef
+  2:20739   error  'hljs' is not defined                                                      no-undef
+  2:21038   error  Unnecessary escape character: \.                                           no-useless-escape
+  2:21084   error  'hljs' is not defined                                                      no-undef
+  2:21122   error  'e' is defined but never used                                              no-unused-vars
+  2:21440   error  'hljs' is not defined                                                      no-undef
+  2:21486   error  'e' is defined but never used                                              no-unused-vars
+  2:21597   error  'hljs' is not defined                                                      no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\docs\js\jquery.json-view.min.js
+  7:1310  error  'd' is already defined         no-redeclare
+  7:1321  error  'c' is already defined         no-redeclare
+  7:1445  error  'i' is already defined         no-redeclare
+  7:2473  error  'r' is defined but never used  no-unused-vars
+  7:2475  error  Empty block statement          no-empty
+  7:2548  error  'jQuery' is not defined        no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\js\ajax-form.js
+   10:37  error  'djdt' is not defined            no-undef
+   15:14  error  '$' is not defined               no-undef
+   16:13  error  '$' is not defined               no-undef
+   81:13  error  '$' is not defined               no-undef
+  106:16  error  'err' is defined but never used  no-unused-vars
+  126:1   error  '$' is not defined               no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\js\bootstrap.min.js
+  6:99     error  't' is defined but never used                                              no-unused-vars
+  6:121    error  'jQuery' is not defined                                                    no-undef
+  6:1063   error  'jQuery' is not defined                                                    no-undef
+  6:2025   error  'jQuery' is not defined                                                    no-undef
+  6:3973   error  'jQuery' is not defined                                                    no-undef
+  6:8061   error  'jQuery' is not defined                                                    no-undef
+  6:11443  error  'jQuery' is not defined                                                    no-undef
+  6:13818  error  'jQuery' is not defined                                                    no-undef
+  6:20192  error  'jQuery' is not defined                                                    no-undef
+  6:23482  error  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+  6:31057  error  'jQuery' is not defined                                                    no-undef
+  6:32796  error  'jQuery' is not defined                                                    no-undef
+  6:35218  error  'jQuery' is not defined                                                    no-undef
+  6:37052  error  'jQuery' is not defined                                                    no-undef
+  6:39546  error  'jQuery' is not defined                                                    no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\js\coreapi-0.1.1.js
+     1:73   error  'module' is not defined                                                                  no-undef
+     1:128  error  'define' is not defined                                                                  no-undef
+     1:140  error  'define' is not defined                                                                  no-undef
+     1:244  error  'global' is not defined                                                                  no-undef
+     1:346  error  'module' is defined but never used. Allowed unused vars must match /^[A-Z_]/u            no-unused-vars
+     1:353  error  'exports' is defined but never used. Allowed unused vars must match /^[A-Z_]/u           no-unused-vars
+     1:457  error  'require' is not defined                                                                 no-undef
+     1:757  error  'require' is not defined                                                                 no-undef
+     1:839  error  'exports' is defined but never used                                                      no-unused-vars
+    35:34   error  'exports' is defined but never used                                                      no-unused-vars
+    48:71   error  'exports' is defined but never used                                                      no-unused-vars
+   104:47   error  'exports' is defined but never used                                                      no-unused-vars
+   136:34   error  'exports' is defined but never used                                                      no-unused-vars
+   177:9    error  Unsafe usage of ThrowStatement                                                           no-unsafe-finally
+   230:107  error  'exports' is defined but never used                                                      no-unused-vars
+   285:14   error  Do not access Object.prototype method 'hasOwnProperty' from target object                no-prototype-builtins
+   329:16   error  Do not access Object.prototype method 'hasOwnProperty' from target object                no-prototype-builtins
+   373:65   error  'exports' is defined but never used                                                      no-unused-vars
+   386:70   error  'exports' is defined but never used                                                      no-unused-vars
+   403:11   error  'options' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+   416:34   error  'exports' is defined but never used                                                      no-unused-vars
+   433:11   error  'options' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+   446:35   error  'exports' is defined but never used                                                      no-unused-vars
+   512:35   error  'exports' is defined but never used                                                      no-unused-vars
+   576:35   error  'exports' is defined but never used                                                      no-unused-vars
+   600:132  error  'exports' is defined but never used                                                      no-unused-vars
+   642:40   error  'decoders' is defined but never used                                                     no-unused-vars
+   657:21   error  Do not access Object.prototype method 'hasOwnProperty' from target object                no-prototype-builtins
+   681:20   error  Do not access Object.prototype method 'hasOwnProperty' from target object                no-prototype-builtins
+   765:118  error  'exports' is defined but never used                                                      no-unused-vars
+   774:46   error  'exports' is defined but never used                                                      no-unused-vars
+   805:9    error  Unsafe usage of ThrowStatement                                                           no-unsafe-finally
+   845:9    error  Unsafe usage of ThrowStatement                                                           no-unsafe-finally
+   865:49   error  'exports' is defined but never used                                                      no-unused-vars
+   896:5    error  Expected a conditional expression and instead saw an assignment                          no-cond-assign
+   936:35   error  'exports' is defined but never used                                                      no-unused-vars
+   976:35   error  'exports' is defined but never used                                                      no-unused-vars
+  1139:16   error  Expected a conditional expression and instead saw an assignment                          no-cond-assign
+  1335:90   error  'exports' is defined but never used                                                      no-unused-vars
+  1391:46   error  'global' is not defined                                                                  no-undef
+  1549:39   error  Unnecessary escape character: \{                                                         no-useless-escape
+  1549:41   error  Unnecessary escape character: \}                                                         no-useless-escape
+  1549:52   error  Unnecessary escape character: \{                                                         no-useless-escape
+  1549:54   error  Unnecessary escape character: \}                                                         no-useless-escape
+  1560:30   error  Unnecessary escape character: \*                                                         no-useless-escape
+  1587:20   error  'require' is defined but never used                                                      no-unused-vars
+  1587:28   error  'module' is defined but never used                                                       no-unused-vars
+  1587:35   error  'exports' is defined but never used                                                      no-unused-vars
+  1602:15   error  'e' is defined but never used                                                            no-unused-vars
+  1624:40   error  Do not access Object.prototype method 'isPrototypeOf' from target object                 no-prototype-builtins
+  1636:28   error  Unnecessary escape character: \^                                                         no-useless-escape
+  1699:21   error  Do not access Object.prototype method 'hasOwnProperty' from target object                no-prototype-builtins
+  1708:20   error  Do not access Object.prototype method 'hasOwnProperty' from target object                no-prototype-builtins
+  1787:49   error  Do not access Object.prototype method 'isPrototypeOf' from target object                 no-prototype-builtins
+  1789:57   error  Do not access Object.prototype method 'isPrototypeOf' from target object                 no-prototype-builtins
+  1791:68   error  Do not access Object.prototype method 'isPrototypeOf' from target object                 no-prototype-builtins
+  1797:64   error  Do not access Object.prototype method 'isPrototypeOf' from target object                 no-prototype-builtins
+  1808:70   error  Do not access Object.prototype method 'isPrototypeOf' from target object                 no-prototype-builtins
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\js\csrf.js
+   1:10  error  'getCookie' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+   8:20  error  'jQuery' is not defined                                                           no-undef
+  44:1   error  '$' is not defined                                                                no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\js\default.js
+   1:1   error  '$' is not defined            no-undef
+   3:3   error  'prettyPrint' is not defined  no-undef
+   6:3   error  '$' is not defined            no-undef
+  12:3   error  '$' is not defined            no-undef
+  13:5   error  '$' is not defined            no-undef
+  16:3   error  '$' is not defined            no-undef
+  17:5   error  '$' is not defined            no-undef
+  20:3   error  '$' is not defined            no-undef
+  26:25  error  'getCookie' is not defined    no-undef
+  33:19  error  '$' is not defined            no-undef
+  41:5   error  '$' is not defined            no-undef
+  44:3   error  '$' is not defined            no-undef
+  45:5   error  '$' is not defined            no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\js\jquery-3.7.1.min.js
+  2:71     error  'module' is not defined                                                    no-undef
+  2:86     error  'module' is not defined                                                    no-undef
+  2:3270   error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:4597   error  Unexpected control character(s) in regular expression: \x1f                no-control-regex
+  2:6525   error  'e' is defined but never used                                              no-unused-vars
+  2:6820   error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:7258   error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:7461   error  'e' is defined but never used                                              no-unused-vars
+  2:7764   error  'e' is defined but never used                                              no-unused-vars
+  2:9052   error  'e' is defined but never used                                              no-unused-vars
+  2:9646   error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:11434  error  'e' is defined but never used                                              no-unused-vars
+  2:11943  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:13049  error  Unexpected constant truthiness on the left-hand side of a `&&` expression  no-constant-binary-expression
+  2:13856  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:14066  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:14224  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:14540  error  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+  2:15232  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:15586  error  'e' is defined but never used                                              no-unused-vars
+  2:15588  error  Empty block statement                                                      no-empty
+  2:17443  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:17541  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:17601  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:17728  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:18898  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:19630  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:19743  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:21298  error  Unnecessary escape character: \/                                           no-useless-escape
+  2:31053  error  'e' is defined but never used                                              no-unused-vars
+  2:31055  error  Empty block statement                                                      no-empty
+  2:34816  error  Unnecessary escape character: \/                                           no-useless-escape
+  2:36474  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:36590  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:43519  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:47142  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:48708  error  'e' is defined but never used                                              no-unused-vars
+  2:48710  error  Empty block statement                                                      no-empty
+  2:57439  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:58614  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:64312  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:67209  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:68901  error  'e' is defined but never used                                              no-unused-vars
+  2:68903  error  Empty block statement                                                      no-empty
+  2:72295  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:73901  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:74681  error  'r.href' is assigned to itself                                             no-self-assign
+  2:74757  error  'e' is defined but never used                                              no-unused-vars
+  2:79555  error  'e' is defined but never used                                              no-unused-vars
+  2:79557  error  Empty block statement                                                      no-empty
+  2:82697  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  2:87218  error  'define' is not defined                                                    no-undef
+  2:87230  error  'define' is not defined                                                    no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\js\load-ajax-form.js
+  1:1  error  '$' is not defined  no-undef
+  2:3  error  '$' is not defined  no-undef
+
+E:\ai cv maker\.venv\Lib\site-packages\rest_framework\static\rest_framework\js\prettify-min.js
+   2:107  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+   2:505  error  'a' is already defined                                                     no-redeclare
+   3:103  error  'j' is already defined                                                     no-redeclare
+   6:36   error  'p' is already defined                                                     no-redeclare
+   6:40   error  'd' is already defined                                                     no-redeclare
+   9:118  error  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+  13:415  error  'f' is already defined                                                     no-redeclare
+  14:58   error  'a' is already defined                                                     no-redeclare
+  15:86   error  'g' is already defined                                                     no-redeclare
+  15:286  error  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+  15:408  error  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+  16:101  error  'm' is already defined                                                     no-redeclare
+  16:126  error  'e' is already defined                                                     no-redeclare
+  16:147  error  'h' is already defined                                                     no-redeclare
+  16:168  error  'a' is already defined                                                     no-redeclare
+  16:397  error  'b' is already defined                                                     no-redeclare
+  19:272  error  'w' is already defined                                                     no-redeclare
+  20:176  error  'v' is already defined                                                     no-redeclare
+  21:172  error  Unnecessary escape character: \!                                           no-useless-escape
+  21:189  error  Unnecessary escape character: \>                                           no-useless-escape
+  25:480  error  'k' is already defined                                                     no-redeclare
+  25:500  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  26:76   error  'o' is already defined                                                     no-redeclare
+  26:378  error  Expected a conditional expression and instead saw an assignment            no-cond-assign
+  27:215  error  'e' is already defined                                                     no-redeclare
+
+E:\ai cv maker\src\App.jsx
+  46:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  44 |
+  45 |   useEffect(() => {
+> 46 |     syncUser()
+     |     ^^^^^^^^ Avoid calling setState() directly within an effect
+  47 |   }, [login, location.pathname])
+  48 |
+  49 |   if (loading) {  react-hooks/set-state-in-effect
+  47:6  warning  React Hook useEffect has a missing dependency: 'syncUser'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               react-hooks/exhaustive-deps
+
+E:\ai cv maker\src\components\resume-form\TemplateSelection.jsx
+  14:11  error  'isPro' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\src\components\resume-templates\UltimateTemplate1.jsx
+  6:11  error  'primaryColor' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  7:11  error  'accentColor' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u   no-unused-vars
+  8:11  error  'lightText' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u     no-unused-vars
+
+E:\ai cv maker\src\components\resume-templates\UltimateTemplate3.jsx
+   7:11  error  'primaryInfo' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    no-unused-vars
+  88:75  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+  86 |                                         <div
+  87 |                                             className="h-full bg-slate-800 group-hover:bg-cyan-500 transition-all duration-500 ease-out"
+> 88 |                                             style={{ width: `${Math.floor(Math.random() * (100 - 60) + 60)}%` }} // Randomized for visual demo
+     |                                                                           ^^^^^^^^^^^^^ Cannot call impure function
+  89 |                                         ></div>
+  90 |                                     </div>
+  91 |                                 </div>  react-hooks/purity
+
+E:\ai cv maker\src\components\ui\Button.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\src\pages\Checkout.jsx
+  1:27  error  'useEffect' is defined but never used. Allowed unused vars must match /^[A-Z_]/u          no-unused-vars
+  9:11  error  'navigate' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\src\pages\CreateResume.jsx
+    2:10  error    'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                      no-unused-vars
+  108:8   warning  React Hook React.useEffect has a missing dependency: 'resumeId'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+E:\ai cv maker\src\pages\ForgotPassword.jsx
+  43:18  error  'err' is defined but never used  no-unused-vars
+  69:18  error  'err' is defined but never used  no-unused-vars
+
+E:\ai cv maker\src\pages\Home.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\src\pages\Login.jsx
+  55:70  error  Unnecessary escape character: \[  no-useless-escape
+  59:18  error  'err' is defined but never used   no-unused-vars
+
+E:\ai cv maker\src\pages\Pricing.jsx
+  55:11  error  'isBengali' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  60:18  error  'e' is defined but never used                                                              no-unused-vars
+
+E:\ai cv maker\src\pages\Register.jsx
+  53:18  error  'err' is defined but never used  no-unused-vars
+  92:18  error  'err' is defined but never used  no-unused-vars
+
+E:\ai cv maker\src\pages\Result.jsx
+  14:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  12 |     useEffect(() => {
+  13 |         if (pdfUrl) {
+> 14 |             setDownloadUrl(pdfUrl)
+     |             ^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  15 |         }
+  16 |     }, [pdfUrl])
+  17 |  react-hooks/set-state-in-effect
+
+Γ£û 1659 problems (1634 errors, 25 warnings)
+  0 errors and 23 warnings potentially fixable with the `--fix` option.
+

@@ -1,0 +1,6 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+print(f"FRONTEND_URL: {os.environ.get('FRONTEND_URL')}")

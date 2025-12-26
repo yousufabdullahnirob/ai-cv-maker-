@@ -1,0 +1,4 @@
+Sending request to https://secure-pay.nagorikpay.com/api/payment/create
+Status: 200
+Body:
+{"status":1,"message":"Payment Link","payment_url":"https:\/\/secure-pay.nagorikpay.com\/api\/execute\/48e9b2e14f53dcc5253ba71bd038c537"}

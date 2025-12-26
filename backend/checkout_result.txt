@@ -1,0 +1,3 @@
+Registering pay_user_231802...
+Checkout Status: 200
+Checkout Response: {"url":"https://payment.rupantorpay.com/api/execute/0038fab142e3fced4344b10b619d270d"}

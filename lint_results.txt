@@ -1,0 +1,97 @@
+
+> ai-cv-maker@0.0.0 lint
+> eslint .
+
+
+E:\ai cv maker\eslint.config.js
+  5:24  error  'globalIgnores' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\src\App.jsx
+  46:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  44 |
+  45 |   useEffect(() => {
+> 46 |     syncUser()
+     |     ^^^^^^^^ Avoid calling setState() directly within an effect
+  47 |   }, [login, location.pathname])
+  48 |
+  49 |   if (loading) {  react-hooks/set-state-in-effect
+  47:6  warning  React Hook useEffect has a missing dependency: 'syncUser'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               react-hooks/exhaustive-deps
+
+E:\ai cv maker\src\components\resume-form\TemplateSelection.jsx
+  14:11  error  'isPro' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\src\components\resume-templates\UltimateTemplate1.jsx
+  6:11  error  'primaryColor' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  7:11  error  'accentColor' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u   no-unused-vars
+  8:11  error  'lightText' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u     no-unused-vars
+
+E:\ai cv maker\src\components\resume-templates\UltimateTemplate3.jsx
+   7:11  error  'primaryInfo' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    no-unused-vars
+  88:75  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+  86 |                                         <div
+  87 |                                             className="h-full bg-slate-800 group-hover:bg-cyan-500 transition-all duration-500 ease-out"
+> 88 |                                             style={{ width: `${Math.floor(Math.random() * (100 - 60) + 60)}%` }} // Randomized for visual demo
+     |                                                                           ^^^^^^^^^^^^^ Cannot call impure function
+  89 |                                         ></div>
+  90 |                                     </div>
+  91 |                                 </div>  react-hooks/purity
+
+E:\ai cv maker\src\components\ui\Button.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\src\pages\Checkout.jsx
+  1:27  error  'useEffect' is defined but never used. Allowed unused vars must match /^[A-Z_]/u          no-unused-vars
+  9:11  error  'navigate' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\src\pages\CreateResume.jsx
+    2:10  error    'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                      no-unused-vars
+  108:8   warning  React Hook React.useEffect has a missing dependency: 'resumeId'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+E:\ai cv maker\src\pages\ForgotPassword.jsx
+  43:18  error  'err' is defined but never used  no-unused-vars
+  69:18  error  'err' is defined but never used  no-unused-vars
+
+E:\ai cv maker\src\pages\Home.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+E:\ai cv maker\src\pages\Login.jsx
+  55:70  error  Unnecessary escape character: \[  no-useless-escape
+  59:18  error  'err' is defined but never used   no-unused-vars
+
+E:\ai cv maker\src\pages\Pricing.jsx
+  55:11  error  'isBengali' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  60:18  error  'e' is defined but never used                                                              no-unused-vars
+
+E:\ai cv maker\src\pages\Register.jsx
+  53:18  error  'err' is defined but never used  no-unused-vars
+  92:18  error  'err' is defined but never used  no-unused-vars
+
+E:\ai cv maker\src\pages\Result.jsx
+  14:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  12 |     useEffect(() => {
+  13 |         if (pdfUrl) {
+> 14 |             setDownloadUrl(pdfUrl)
+     |             ^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  15 |         }
+  16 |     }, [pdfUrl])
+  17 |  react-hooks/set-state-in-effect
+
+Γ£û 24 problems (22 errors, 2 warnings)
+
